@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+*.token
+credentials*
+secrets*
+*.log
+*.exe
+*.test
+coverage.out
